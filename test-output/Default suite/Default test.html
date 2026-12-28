@@ -1,0 +1,436 @@
+<html>
+<head>
+<title>TestNG:  Default test</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>Default test</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>0/11/0</td>
+</tr><tr>
+<td>Started on:</td><td>Mon Dec 28 17:34:25 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>6 seconds (6524 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='testRunner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: testRunner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify Continue with OTP with different Inputs", "CORZAAR IMS Mobile Application"</td>
+<td><div><pre>io.cucumber.testng.UndefinedStepException: The step &apos;User should gets to expected &quot;numberlength&quot; page&apos; is undefined.
+You can implement this step using the snippet(s) below:
+
+@Then(&quot;User should gets to expected {string} page&quot;)
+public void user_should_gets_to_expected_page(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.User should gets to expected &quot;numberlength&quot; page(file:///C:/Users/Admin/eclipse-workspace/CorzaarIMSMerchant/src/test/resources/features/1.MerchantLogin.feature:14)
+</pre></div><a href='#' onClick='toggleBox("stack-trace32737623", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace32737623'><pre>io.cucumber.testng.UndefinedStepException: The step &apos;User should gets to expected &quot;numberlength&quot; page&apos; is undefined.
+You can implement this step using the snippet(s) below:
+
+@Then(&quot;User should gets to expected {string} page&quot;)
+public void user_should_gets_to_expected_page(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.User should gets to expected &quot;numberlength&quot; page(file:///C:/Users/Admin/eclipse-workspace/CorzaarIMSMerchant/src/test/resources/features/1.MerchantLogin.feature:14)
+</pre></div></td>
+<td>0</td>
+<td>testRunner.TestRunner@4009e306</td></tr>
+<tr>
+<td title='testRunner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: testRunner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify Continue with OTP with different Inputs", "CORZAAR IMS Mobile Application"</td>
+<td><div><pre>io.cucumber.testng.UndefinedStepException: The step &apos;User should gets to expected &quot;numberlength&quot; page&apos; is undefined.
+You can implement this step using the snippet(s) below:
+
+@Then(&quot;User should gets to expected {string} page&quot;)
+public void user_should_gets_to_expected_page(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.User should gets to expected &quot;numberlength&quot; page(file:///C:/Users/Admin/eclipse-workspace/CorzaarIMSMerchant/src/test/resources/features/1.MerchantLogin.feature:14)
+</pre></div><a href='#' onClick='toggleBox("stack-trace2049837144", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace2049837144'><pre>io.cucumber.testng.UndefinedStepException: The step &apos;User should gets to expected &quot;numberlength&quot; page&apos; is undefined.
+You can implement this step using the snippet(s) below:
+
+@Then(&quot;User should gets to expected {string} page&quot;)
+public void user_should_gets_to_expected_page(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.User should gets to expected &quot;numberlength&quot; page(file:///C:/Users/Admin/eclipse-workspace/CorzaarIMSMerchant/src/test/resources/features/1.MerchantLogin.feature:14)
+</pre></div></td>
+<td>0</td>
+<td>testRunner.TestRunner@4009e306</td></tr>
+<tr>
+<td title='testRunner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: testRunner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify Continue with OTP with different Inputs", "CORZAAR IMS Mobile Application"</td>
+<td><div><pre>io.cucumber.testng.UndefinedStepException: The step &apos;User should gets to expected &quot;otplength&quot; page&apos; is undefined.
+You can implement this step using the snippet(s) below:
+
+@Then(&quot;User should gets to expected {string} page&quot;)
+public void user_should_gets_to_expected_page(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.User should gets to expected &quot;otplength&quot; page(file:///C:/Users/Admin/eclipse-workspace/CorzaarIMSMerchant/src/test/resources/features/1.MerchantLogin.feature:14)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1368193098", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1368193098'><pre>io.cucumber.testng.UndefinedStepException: The step &apos;User should gets to expected &quot;otplength&quot; page&apos; is undefined.
+You can implement this step using the snippet(s) below:
+
+@Then(&quot;User should gets to expected {string} page&quot;)
+public void user_should_gets_to_expected_page(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.User should gets to expected &quot;otplength&quot; page(file:///C:/Users/Admin/eclipse-workspace/CorzaarIMSMerchant/src/test/resources/features/1.MerchantLogin.feature:14)
+</pre></div></td>
+<td>0</td>
+<td>testRunner.TestRunner@4009e306</td></tr>
+<tr>
+<td title='testRunner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: testRunner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify Continue with OTP with different Inputs", "CORZAAR IMS Mobile Application"</td>
+<td><div><pre>io.cucumber.testng.UndefinedStepException: The step &apos;User should gets to expected &quot;empty&quot; page&apos; is undefined.
+You can implement this step using the snippet(s) below:
+
+@Then(&quot;User should gets to expected {string} page&quot;)
+public void user_should_gets_to_expected_page(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.User should gets to expected &quot;empty&quot; page(file:///C:/Users/Admin/eclipse-workspace/CorzaarIMSMerchant/src/test/resources/features/1.MerchantLogin.feature:14)
+</pre></div><a href='#' onClick='toggleBox("stack-trace741370455", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace741370455'><pre>io.cucumber.testng.UndefinedStepException: The step &apos;User should gets to expected &quot;empty&quot; page&apos; is undefined.
+You can implement this step using the snippet(s) below:
+
+@Then(&quot;User should gets to expected {string} page&quot;)
+public void user_should_gets_to_expected_page(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.User should gets to expected &quot;empty&quot; page(file:///C:/Users/Admin/eclipse-workspace/CorzaarIMSMerchant/src/test/resources/features/1.MerchantLogin.feature:14)
+</pre></div></td>
+<td>1</td>
+<td>testRunner.TestRunner@4009e306</td></tr>
+<tr>
+<td title='testRunner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: testRunner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify Course Creation in Courses module", "Corzaar IMS Mobile Application"</td>
+<td><div><pre>io.cucumber.testng.UndefinedStepException: The step &apos;User tap Create a course button&apos; and 7 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given(&quot;User tap Create a course button&quot;)
+public void user_tap_create_a_course_button() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When(&quot;User taps Add Course button&quot;)
+public void user_taps_add_course_button() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When(&quot;User enters the {string} of the course&quot;)
+public void user_enters_the_of_the_course(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When(&quot;user enters {string} of the course&quot;)
+public void user_enters_of_the_course(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When(&quot;User taps the {string} for the course&quot;)
+public void user_taps_the_for_the_course(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When(&quot;User Set the {string} for the Course&quot;)
+public void user_set_the_for_the_course(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When(&quot;User sets the Course {string}&quot;)
+public void user_sets_the_course(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then(&quot;User taps submit for admin review button&quot;)
+public void user_taps_submit_for_admin_review_button() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.User tap Create a course button(file:///C:/Users/Admin/eclipse-workspace/CorzaarIMSMerchant/src/test/resources/features/2.CourseCreation.feature:5)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1198158701", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1198158701'><pre>io.cucumber.testng.UndefinedStepException: The step &apos;User tap Create a course button&apos; and 7 other step(s) are undefined.
+You can implement these steps using the snippet(s) below:
+
+@Given(&quot;User tap Create a course button&quot;)
+public void user_tap_create_a_course_button() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When(&quot;User taps Add Course button&quot;)
+public void user_taps_add_course_button() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When(&quot;User enters the {string} of the course&quot;)
+public void user_enters_the_of_the_course(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When(&quot;user enters {string} of the course&quot;)
+public void user_enters_of_the_course(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When(&quot;User taps the {string} for the course&quot;)
+public void user_taps_the_for_the_course(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When(&quot;User Set the {string} for the Course&quot;)
+public void user_set_the_for_the_course(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@When(&quot;User sets the Course {string}&quot;)
+public void user_sets_the_course(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+@Then(&quot;User taps submit for admin review button&quot;)
+public void user_taps_submit_for_admin_review_button() {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.User tap Create a course button(file:///C:/Users/Admin/eclipse-workspace/CorzaarIMSMerchant/src/test/resources/features/2.CourseCreation.feature:5)
+</pre></div></td>
+<td>0</td>
+<td>testRunner.TestRunner@4009e306</td></tr>
+<tr>
+<td title='testRunner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: testRunner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify Continue with OTP with different Inputs", "CORZAAR IMS Mobile Application"</td>
+<td><div><pre>io.cucumber.testng.UndefinedStepException: The step &apos;User should gets to expected &quot;emptypass&quot; page&apos; is undefined.
+You can implement this step using the snippet(s) below:
+
+@Then(&quot;User should gets to expected {string} page&quot;)
+public void user_should_gets_to_expected_page(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.User should gets to expected &quot;emptypass&quot; page(file:///C:/Users/Admin/eclipse-workspace/CorzaarIMSMerchant/src/test/resources/features/1.MerchantLogin.feature:14)
+</pre></div><a href='#' onClick='toggleBox("stack-trace1536478396", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1536478396'><pre>io.cucumber.testng.UndefinedStepException: The step &apos;User should gets to expected &quot;emptypass&quot; page&apos; is undefined.
+You can implement this step using the snippet(s) below:
+
+@Then(&quot;User should gets to expected {string} page&quot;)
+public void user_should_gets_to_expected_page(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.User should gets to expected &quot;emptypass&quot; page(file:///C:/Users/Admin/eclipse-workspace/CorzaarIMSMerchant/src/test/resources/features/1.MerchantLogin.feature:14)
+</pre></div></td>
+<td>0</td>
+<td>testRunner.TestRunner@4009e306</td></tr>
+<tr>
+<td title='testRunner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: testRunner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify Continue with OTP with different Inputs", "CORZAAR IMS Mobile Application"</td>
+<td><div><pre>io.cucumber.testng.UndefinedStepException: The step &apos;User should gets to expected &quot;specialotp&quot; page&apos; is undefined.
+You can implement this step using the snippet(s) below:
+
+@Then(&quot;User should gets to expected {string} page&quot;)
+public void user_should_gets_to_expected_page(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.User should gets to expected &quot;specialotp&quot; page(file:///C:/Users/Admin/eclipse-workspace/CorzaarIMSMerchant/src/test/resources/features/1.MerchantLogin.feature:14)
+</pre></div><a href='#' onClick='toggleBox("stack-trace193625667", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace193625667'><pre>io.cucumber.testng.UndefinedStepException: The step &apos;User should gets to expected &quot;specialotp&quot; page&apos; is undefined.
+You can implement this step using the snippet(s) below:
+
+@Then(&quot;User should gets to expected {string} page&quot;)
+public void user_should_gets_to_expected_page(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.User should gets to expected &quot;specialotp&quot; page(file:///C:/Users/Admin/eclipse-workspace/CorzaarIMSMerchant/src/test/resources/features/1.MerchantLogin.feature:14)
+</pre></div></td>
+<td>0</td>
+<td>testRunner.TestRunner@4009e306</td></tr>
+<tr>
+<td title='testRunner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: testRunner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify Continue with OTP with different Inputs", "CORZAAR IMS Mobile Application"</td>
+<td><div><pre>io.cucumber.testng.UndefinedStepException: The step &apos;User should gets to expected &quot;emptymail&quot; page&apos; is undefined.
+You can implement this step using the snippet(s) below:
+
+@Then(&quot;User should gets to expected {string} page&quot;)
+public void user_should_gets_to_expected_page(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.User should gets to expected &quot;emptymail&quot; page(file:///C:/Users/Admin/eclipse-workspace/CorzaarIMSMerchant/src/test/resources/features/1.MerchantLogin.feature:14)
+</pre></div><a href='#' onClick='toggleBox("stack-trace954937264", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace954937264'><pre>io.cucumber.testng.UndefinedStepException: The step &apos;User should gets to expected &quot;emptymail&quot; page&apos; is undefined.
+You can implement this step using the snippet(s) below:
+
+@Then(&quot;User should gets to expected {string} page&quot;)
+public void user_should_gets_to_expected_page(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.User should gets to expected &quot;emptymail&quot; page(file:///C:/Users/Admin/eclipse-workspace/CorzaarIMSMerchant/src/test/resources/features/1.MerchantLogin.feature:14)
+</pre></div></td>
+<td>0</td>
+<td>testRunner.TestRunner@4009e306</td></tr>
+<tr>
+<td title='testRunner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: testRunner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify Continue with OTP with different Inputs", "CORZAAR IMS Mobile Application"</td>
+<td><div><pre>io.cucumber.testng.UndefinedStepException: The step &apos;User should gets to expected &quot;namelength&quot; page&apos; is undefined.
+You can implement this step using the snippet(s) below:
+
+@Then(&quot;User should gets to expected {string} page&quot;)
+public void user_should_gets_to_expected_page(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.User should gets to expected &quot;namelength&quot; page(file:///C:/Users/Admin/eclipse-workspace/CorzaarIMSMerchant/src/test/resources/features/1.MerchantLogin.feature:14)
+</pre></div><a href='#' onClick='toggleBox("stack-trace253767021", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace253767021'><pre>io.cucumber.testng.UndefinedStepException: The step &apos;User should gets to expected &quot;namelength&quot; page&apos; is undefined.
+You can implement this step using the snippet(s) below:
+
+@Then(&quot;User should gets to expected {string} page&quot;)
+public void user_should_gets_to_expected_page(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.User should gets to expected &quot;namelength&quot; page(file:///C:/Users/Admin/eclipse-workspace/CorzaarIMSMerchant/src/test/resources/features/1.MerchantLogin.feature:14)
+</pre></div></td>
+<td>0</td>
+<td>testRunner.TestRunner@4009e306</td></tr>
+<tr>
+<td title='testRunner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: testRunner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify Continue with OTP with different Inputs", "CORZAAR IMS Mobile Application"</td>
+<td><div><pre>io.cucumber.testng.UndefinedStepException: The step &apos;User should gets to expected &quot;Validotp&quot; page&apos; is undefined.
+You can implement this step using the snippet(s) below:
+
+@Then(&quot;User should gets to expected {string} page&quot;)
+public void user_should_gets_to_expected_page(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.User should gets to expected &quot;Validotp&quot; page(file:///C:/Users/Admin/eclipse-workspace/CorzaarIMSMerchant/src/test/resources/features/1.MerchantLogin.feature:14)
+</pre></div><a href='#' onClick='toggleBox("stack-trace537483956", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace537483956'><pre>io.cucumber.testng.UndefinedStepException: The step &apos;User should gets to expected &quot;Validotp&quot; page&apos; is undefined.
+You can implement this step using the snippet(s) below:
+
+@Then(&quot;User should gets to expected {string} page&quot;)
+public void user_should_gets_to_expected_page(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.User should gets to expected &quot;Validotp&quot; page(file:///C:/Users/Admin/eclipse-workspace/CorzaarIMSMerchant/src/test/resources/features/1.MerchantLogin.feature:14)
+</pre></div></td>
+<td>0</td>
+<td>testRunner.TestRunner@4009e306</td></tr>
+<tr>
+<td title='testRunner.TestRunner.runScenario()'><b>runScenario</b><br>Test class: testRunner.TestRunner<br>Test method: Runs Cucumber Scenarios<br>Parameters: "Verify Continue with OTP with different Inputs", "CORZAAR IMS Mobile Application"</td>
+<td><div><pre>io.cucumber.testng.UndefinedStepException: The step &apos;User should gets to expected &quot;emptyotp&quot; page&apos; is undefined.
+You can implement this step using the snippet(s) below:
+
+@Then(&quot;User should gets to expected {string} page&quot;)
+public void user_should_gets_to_expected_page(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.User should gets to expected &quot;emptyotp&quot; page(file:///C:/Users/Admin/eclipse-workspace/CorzaarIMSMerchant/src/test/resources/features/1.MerchantLogin.feature:14)
+</pre></div><a href='#' onClick='toggleBox("stack-trace655713354", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace655713354'><pre>io.cucumber.testng.UndefinedStepException: The step &apos;User should gets to expected &quot;emptyotp&quot; page&apos; is undefined.
+You can implement this step using the snippet(s) below:
+
+@Then(&quot;User should gets to expected {string} page&quot;)
+public void user_should_gets_to_expected_page(String string) {
+    // Write code here that turns the phrase above into concrete actions
+    throw new io.cucumber.java.PendingException();
+}
+
+	at ✽.User should gets to expected &quot;emptyotp&quot; page(file:///C:/Users/Admin/eclipse-workspace/CorzaarIMSMerchant/src/test/resources/features/1.MerchantLogin.feature:14)
+</pre></div></td>
+<td>0</td>
+<td>testRunner.TestRunner@4009e306</td></tr>
+</table><p>
+</body>
+</html>
