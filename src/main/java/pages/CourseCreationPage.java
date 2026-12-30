@@ -33,7 +33,7 @@ public class CourseCreationPage {
 		this.utils = new ElementUtils(driver);
 	}
 
-	public void clickcouponsModule() {
+	public void clickCreateACourse() {
 		utils.click(CourseCreate);
 	}
 
@@ -41,31 +41,63 @@ public class CourseCreationPage {
 		return utils.getText(Signout);
 	}
 
-	public void clicknewCoupon() {
+	public void clickAddCourse() {
 		utils.click(AddCourse);
 	}
 
-	public void enterCouponCode(String string) {
+	public void enterCourseTitle(String string) {
 		utils.sendKeys(Title, string);
 	}
 
-	public void enterCouponDescription(String string) {
+	public void enterCourseDescription(String string) {
 		utils.sendKeys(Description, string);
 	}
 
-	public void enterDiscountPercent(String string) {
-		utils.sendKeys(allCategoriesName, string);
+	public void clickCategoryName() {
+		utils.click(allCategoriesName);
 	}
 
-	public void enterduration(String string) {
+	public void enterCourseduration(String string) {
 		utils.sendKeys(duration, string);
 	}
 
-	public void enterFees(String string) {
+	public void enterCourseFees(String string) {
 		utils.sendKeys(Fees, string);
 	}
 
-	public void clickSubmitForAdmin() {
+	public void clickSubmitForAdminReview() {
 		utils.click(SubmitForAdmin);
+	}
+
+	public void clickAddModule() {
+		utils.click(Addmodule);
+	}
+
+	public void clickAddTopics() {
+		utils.click(AddTopics);
+	}
+
+	public void clickChooseImage() {
+		utils.click(ChooseImage);
+	}
+
+	public void enterModule1Title(String string) {
+		utils.sendKeys(Module1Title, string);
+	}
+
+	public void enterModule1Description(String string) {
+		utils.sendKeys(Module1Description, string);
+	}
+
+	public void enterModule1Duration(String string) {
+		utils.sendKeys(Module1Duration, string);
+	}
+
+	public void enterModule1Topics(String string) {
+		utils.sendKeys(Module1Topics, string);
+	}
+
+	public String ImagePageText() {
+		return utils.getText(PrivateItems);
 	}
 }

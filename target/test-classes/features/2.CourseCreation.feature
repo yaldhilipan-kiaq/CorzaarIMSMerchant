@@ -1,9 +1,12 @@
-@course
 Feature: Corzaar IMS Mobile Application
 
+  Background:
+    Given User Launch the mobile application and Login
+    Then Validate user is on the merchant portal
+
   Scenario Outline: Verify Course Creation in Courses module
-    Given User tap Create a course button
-    When User taps Add Course button
+    When User tap Create a course button
+    And User taps Add Course button
     And User enters the "<title>" of the course
     And user enters "<description>" of the course
     And User tapss the Add module button

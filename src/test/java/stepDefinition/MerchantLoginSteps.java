@@ -42,26 +42,9 @@ public class MerchantLoginSteps {
 		log.clickContinuewithOtp();
 	}
 
-	@Then("User should navigates to the OTP page")
-	public void user_should_navigates_to_the_otp_page() {
-//		String actual = log.VerificationCodeText();
-//		String expected = "";
-//		Assert.assertEquals(actual, expected);
-	}
-
-	@When("User enters the OTP number {string}")
-	public void user_enters_the_otp_number(String string) {
-		log.enterOTP(string);
-	}
-
-	@When("User clicks the Verify and Continue button")
-	public void user_clicks_the_verify_and_continue_button() {
-		log.clickVerifyandContinue();
-	}
-
-	@Then("User should gets to expected {string} page")
-	public void user_should_gets_to_expected_page(String expectedpage) {
-		switch (expectedpage) {
+	@Then("User should gets to expect {string} page")
+	public void user_should_gets_to_expect_page(String expect) {
+		switch (expect) {
 		case "empty":
 			String nametext = log.EmailMessageText();
 			System.out.println(nametext);
@@ -82,6 +65,7 @@ public class MerchantLoginSteps {
 			Assert.assertTrue(log.NameMessagedisplayed());
 			break;
 		case "namelength":
+
 			String namelength = log.EmailMessageText();
 			System.out.println(namelength);
 			Assert.assertTrue(log.NameMessagedisplayed());
@@ -91,6 +75,30 @@ public class MerchantLoginSteps {
 			System.out.println(numberlength);
 			Assert.assertTrue(log.MobileMessagedisplayed());
 			break;
+
+		}
+	}
+
+	@Then("User should navigates to the OTP page")
+	public void user_should_navigates_to_the_otp_page() {
+		String actual = log.SecureAccessText();
+		String expected = "SECURE ACCESS";
+		Assert.assertEquals(actual, expected);
+	}
+
+	@When("User enters the OTP number {string}")
+	public void user_enters_the_otp_number(String string) {
+		log.enterOTP(string);
+	}
+
+	@When("User clicks the Verify and Continue button")
+	public void user_clicks_the_verify_and_continue_button() {
+		log.clickVerifyandContinue();
+	}
+
+	@Then("User should gets to expected {string} page")
+	public void user_should_gets_to_expected_page(String expectedpage) {
+		switch (expectedpage) {
 		case "emptyotp":
 			String emptyotp = log.otpText();
 			System.out.println(emptyotp);

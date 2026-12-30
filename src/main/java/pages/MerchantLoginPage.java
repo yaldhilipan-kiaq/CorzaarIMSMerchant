@@ -33,14 +33,16 @@ public class MerchantLoginPage {
 	private By SignOut = AppiumBy.androidUIAutomator("new UiSelector().text(\"Yes, sign out\")");
 	private By Merchant = AppiumBy.androidUIAutomator("new UiSelector().text(\"MERCHANT / INSTITUTE\")");
 
+	private By SendingOTP = AppiumBy.androidUIAutomator("new UiSelector().text(\"Sending OTP...\")");
 	public MerchantLoginPage(AppiumDriver driver) {
 		this.utils = new ElementUtils(driver);
 	}
 
 	public void ValidLogin() {
 		utils.click(SignIn);
-		utils.sendKeys(InstituteName, "learner");
-		utils.sendKeys(MobileNumber, "9080479635");
+		utils.click(Institute);
+		utils.sendKeys(InstituteName, "merchant");
+		utils.sendKeys(MobileNumber, "9080479636");
 		utils.click(ContinueWithOtp);
 		utils.sendKeys(OTPField, "482913");
 		utils.click(VerifyandContinue);

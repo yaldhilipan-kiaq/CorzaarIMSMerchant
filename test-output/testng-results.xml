@@ -1,27 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="11" passed="0" failed="11" skipped="0">
+<testng-results ignored="0" total="8" passed="7" failed="1" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-28T17:34:25 IST" name="Default suite" finished-at="2026-12-28T17:34:31 IST" duration-ms="6524">
+  <suite started-at="2026-12-30T18:22:16 IST" name="Default suite" finished-at="2026-12-30T18:22:19 IST" duration-ms="3296">
     <groups>
       <group name="cucumber">
         <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@4009e306]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
       </group> <!-- cucumber -->
     </groups>
-    <test started-at="2026-12-28T17:34:25 IST" name="Default test" finished-at="2026-12-28T17:34:31 IST" duration-ms="6524">
+    <test started-at="2026-12-30T18:22:16 IST" name="Default test" finished-at="2026-12-30T18:22:19 IST" duration-ms="3296">
       <class name="testRunner.TestRunner">
-        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:testRunner.TestRunner@4009e306]" started-at="2026-12-28T17:34:25 IST" name="setUpClass" finished-at="2026-12-28T17:34:28 IST" duration-ms="3286" status="PASS">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:testRunner.TestRunner@4009e306]" started-at="2026-12-30T18:22:16 IST" name="setUpClass" finished-at="2026-12-30T18:22:17 IST" duration-ms="1458" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[org.testng.TestRunner@c6634d]]>
+                <![CDATA[org.testng.TestRunner@1d61c6dc]]>
               </value>
             </param>
           </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUpClass -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@4009e306]" started-at="2026-12-28T17:34:28 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-28T17:34:29 IST" duration-ms="1217" status="FAIL">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@4009e306]" started-at="2026-12-30T18:22:17 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-30T18:22:18 IST" duration-ms="556" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Without OTP"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["CORZAAR IMS Mobile Application"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@4009e306]" started-at="2026-12-30T18:22:18 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-30T18:22:18 IST" duration-ms="131" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -34,36 +50,10 @@
               </value>
             </param>
           </params>
-          <exception class="io.cucumber.testng.UndefinedStepException">
-            <message>
-              <![CDATA[The step 'User should gets to expected "empty" page' is undefined.
-You can implement this step using the snippet(s) below:
-
-@Then("User should gets to expected {string} page")
-public void user_should_gets_to_expected_page(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[io.cucumber.testng.UndefinedStepException: The step 'User should gets to expected "empty" page' is undefined.
-You can implement this step using the snippet(s) below:
-
-@Then("User should gets to expected {string} page")
-public void user_should_gets_to_expected_page(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-
-at ✽.User should gets to expected "empty" page(file:///C:/Users/Admin/eclipse-workspace/CorzaarIMSMerchant/src/test/resources/features/1.MerchantLogin.feature:14)
-]]>
-            </full-stacktrace>
-          </exception> <!-- io.cucumber.testng.UndefinedStepException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@4009e306]" started-at="2026-12-28T17:34:29 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-28T17:34:29 IST" duration-ms="132" status="FAIL">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@4009e306]" started-at="2026-12-30T18:22:18 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-30T18:22:18 IST" duration-ms="111" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -76,36 +66,10 @@ at ✽.User should gets to expected "empty" page(file:///C:/Users/Admin/eclipse-
               </value>
             </param>
           </params>
-          <exception class="io.cucumber.testng.UndefinedStepException">
-            <message>
-              <![CDATA[The step 'User should gets to expected "emptypass" page' is undefined.
-You can implement this step using the snippet(s) below:
-
-@Then("User should gets to expected {string} page")
-public void user_should_gets_to_expected_page(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[io.cucumber.testng.UndefinedStepException: The step 'User should gets to expected "emptypass" page' is undefined.
-You can implement this step using the snippet(s) below:
-
-@Then("User should gets to expected {string} page")
-public void user_should_gets_to_expected_page(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-
-at ✽.User should gets to expected "emptypass" page(file:///C:/Users/Admin/eclipse-workspace/CorzaarIMSMerchant/src/test/resources/features/1.MerchantLogin.feature:14)
-]]>
-            </full-stacktrace>
-          </exception> <!-- io.cucumber.testng.UndefinedStepException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@4009e306]" started-at="2026-12-28T17:34:29 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-28T17:34:30 IST" duration-ms="149" status="FAIL">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@4009e306]" started-at="2026-12-30T18:22:18 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-30T18:22:18 IST" duration-ms="155" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -118,36 +82,10 @@ at ✽.User should gets to expected "emptypass" page(file:///C:/Users/Admin/ecli
               </value>
             </param>
           </params>
-          <exception class="io.cucumber.testng.UndefinedStepException">
-            <message>
-              <![CDATA[The step 'User should gets to expected "emptymail" page' is undefined.
-You can implement this step using the snippet(s) below:
-
-@Then("User should gets to expected {string} page")
-public void user_should_gets_to_expected_page(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[io.cucumber.testng.UndefinedStepException: The step 'User should gets to expected "emptymail" page' is undefined.
-You can implement this step using the snippet(s) below:
-
-@Then("User should gets to expected {string} page")
-public void user_should_gets_to_expected_page(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-
-at ✽.User should gets to expected "emptymail" page(file:///C:/Users/Admin/eclipse-workspace/CorzaarIMSMerchant/src/test/resources/features/1.MerchantLogin.feature:14)
-]]>
-            </full-stacktrace>
-          </exception> <!-- io.cucumber.testng.UndefinedStepException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@4009e306]" started-at="2026-12-28T17:34:30 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-28T17:34:30 IST" duration-ms="138" status="FAIL">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@4009e306]" started-at="2026-12-30T18:22:18 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-30T18:22:18 IST" duration-ms="129" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -160,288 +98,10 @@ at ✽.User should gets to expected "emptymail" page(file:///C:/Users/Admin/ecli
               </value>
             </param>
           </params>
-          <exception class="io.cucumber.testng.UndefinedStepException">
-            <message>
-              <![CDATA[The step 'User should gets to expected "namelength" page' is undefined.
-You can implement this step using the snippet(s) below:
-
-@Then("User should gets to expected {string} page")
-public void user_should_gets_to_expected_page(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[io.cucumber.testng.UndefinedStepException: The step 'User should gets to expected "namelength" page' is undefined.
-You can implement this step using the snippet(s) below:
-
-@Then("User should gets to expected {string} page")
-public void user_should_gets_to_expected_page(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-
-at ✽.User should gets to expected "namelength" page(file:///C:/Users/Admin/eclipse-workspace/CorzaarIMSMerchant/src/test/resources/features/1.MerchantLogin.feature:14)
-]]>
-            </full-stacktrace>
-          </exception> <!-- io.cucumber.testng.UndefinedStepException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@4009e306]" started-at="2026-12-28T17:34:30 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-28T17:34:30 IST" duration-ms="213" status="FAIL">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA["Verify Continue with OTP with different Inputs"]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA["CORZAAR IMS Mobile Application"]]>
-              </value>
-            </param>
-          </params>
-          <exception class="io.cucumber.testng.UndefinedStepException">
-            <message>
-              <![CDATA[The step 'User should gets to expected "numberlength" page' is undefined.
-You can implement this step using the snippet(s) below:
-
-@Then("User should gets to expected {string} page")
-public void user_should_gets_to_expected_page(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[io.cucumber.testng.UndefinedStepException: The step 'User should gets to expected "numberlength" page' is undefined.
-You can implement this step using the snippet(s) below:
-
-@Then("User should gets to expected {string} page")
-public void user_should_gets_to_expected_page(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-
-at ✽.User should gets to expected "numberlength" page(file:///C:/Users/Admin/eclipse-workspace/CorzaarIMSMerchant/src/test/resources/features/1.MerchantLogin.feature:14)
-]]>
-            </full-stacktrace>
-          </exception> <!-- io.cucumber.testng.UndefinedStepException -->
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@4009e306]" started-at="2026-12-28T17:34:30 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-28T17:34:30 IST" duration-ms="158" status="FAIL">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA["Verify Continue with OTP with different Inputs"]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA["CORZAAR IMS Mobile Application"]]>
-              </value>
-            </param>
-          </params>
-          <exception class="io.cucumber.testng.UndefinedStepException">
-            <message>
-              <![CDATA[The step 'User should gets to expected "numberlength" page' is undefined.
-You can implement this step using the snippet(s) below:
-
-@Then("User should gets to expected {string} page")
-public void user_should_gets_to_expected_page(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[io.cucumber.testng.UndefinedStepException: The step 'User should gets to expected "numberlength" page' is undefined.
-You can implement this step using the snippet(s) below:
-
-@Then("User should gets to expected {string} page")
-public void user_should_gets_to_expected_page(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-
-at ✽.User should gets to expected "numberlength" page(file:///C:/Users/Admin/eclipse-workspace/CorzaarIMSMerchant/src/test/resources/features/1.MerchantLogin.feature:14)
-]]>
-            </full-stacktrace>
-          </exception> <!-- io.cucumber.testng.UndefinedStepException -->
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@4009e306]" started-at="2026-12-28T17:34:30 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-28T17:34:30 IST" duration-ms="129" status="FAIL">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA["Verify Continue with OTP with different Inputs"]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA["CORZAAR IMS Mobile Application"]]>
-              </value>
-            </param>
-          </params>
-          <exception class="io.cucumber.testng.UndefinedStepException">
-            <message>
-              <![CDATA[The step 'User should gets to expected "emptyotp" page' is undefined.
-You can implement this step using the snippet(s) below:
-
-@Then("User should gets to expected {string} page")
-public void user_should_gets_to_expected_page(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[io.cucumber.testng.UndefinedStepException: The step 'User should gets to expected "emptyotp" page' is undefined.
-You can implement this step using the snippet(s) below:
-
-@Then("User should gets to expected {string} page")
-public void user_should_gets_to_expected_page(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-
-at ✽.User should gets to expected "emptyotp" page(file:///C:/Users/Admin/eclipse-workspace/CorzaarIMSMerchant/src/test/resources/features/1.MerchantLogin.feature:14)
-]]>
-            </full-stacktrace>
-          </exception> <!-- io.cucumber.testng.UndefinedStepException -->
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@4009e306]" started-at="2026-12-28T17:34:30 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-28T17:34:30 IST" duration-ms="198" status="FAIL">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA["Verify Continue with OTP with different Inputs"]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA["CORZAAR IMS Mobile Application"]]>
-              </value>
-            </param>
-          </params>
-          <exception class="io.cucumber.testng.UndefinedStepException">
-            <message>
-              <![CDATA[The step 'User should gets to expected "otplength" page' is undefined.
-You can implement this step using the snippet(s) below:
-
-@Then("User should gets to expected {string} page")
-public void user_should_gets_to_expected_page(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[io.cucumber.testng.UndefinedStepException: The step 'User should gets to expected "otplength" page' is undefined.
-You can implement this step using the snippet(s) below:
-
-@Then("User should gets to expected {string} page")
-public void user_should_gets_to_expected_page(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-
-at ✽.User should gets to expected "otplength" page(file:///C:/Users/Admin/eclipse-workspace/CorzaarIMSMerchant/src/test/resources/features/1.MerchantLogin.feature:14)
-]]>
-            </full-stacktrace>
-          </exception> <!-- io.cucumber.testng.UndefinedStepException -->
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@4009e306]" started-at="2026-12-28T17:34:30 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-28T17:34:31 IST" duration-ms="124" status="FAIL">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA["Verify Continue with OTP with different Inputs"]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA["CORZAAR IMS Mobile Application"]]>
-              </value>
-            </param>
-          </params>
-          <exception class="io.cucumber.testng.UndefinedStepException">
-            <message>
-              <![CDATA[The step 'User should gets to expected "specialotp" page' is undefined.
-You can implement this step using the snippet(s) below:
-
-@Then("User should gets to expected {string} page")
-public void user_should_gets_to_expected_page(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[io.cucumber.testng.UndefinedStepException: The step 'User should gets to expected "specialotp" page' is undefined.
-You can implement this step using the snippet(s) below:
-
-@Then("User should gets to expected {string} page")
-public void user_should_gets_to_expected_page(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-
-at ✽.User should gets to expected "specialotp" page(file:///C:/Users/Admin/eclipse-workspace/CorzaarIMSMerchant/src/test/resources/features/1.MerchantLogin.feature:14)
-]]>
-            </full-stacktrace>
-          </exception> <!-- io.cucumber.testng.UndefinedStepException -->
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@4009e306]" started-at="2026-12-28T17:34:31 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-28T17:34:31 IST" duration-ms="140" status="FAIL">
-          <params>
-            <param index="0">
-              <value>
-                <![CDATA["Verify Continue with OTP with different Inputs"]]>
-              </value>
-            </param>
-            <param index="1">
-              <value>
-                <![CDATA["CORZAAR IMS Mobile Application"]]>
-              </value>
-            </param>
-          </params>
-          <exception class="io.cucumber.testng.UndefinedStepException">
-            <message>
-              <![CDATA[The step 'User should gets to expected "Validotp" page' is undefined.
-You can implement this step using the snippet(s) below:
-
-@Then("User should gets to expected {string} page")
-public void user_should_gets_to_expected_page(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[io.cucumber.testng.UndefinedStepException: The step 'User should gets to expected "Validotp" page' is undefined.
-You can implement this step using the snippet(s) below:
-
-@Then("User should gets to expected {string} page")
-public void user_should_gets_to_expected_page(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-
-at ✽.User should gets to expected "Validotp" page(file:///C:/Users/Admin/eclipse-workspace/CorzaarIMSMerchant/src/test/resources/features/1.MerchantLogin.feature:14)
-]]>
-            </full-stacktrace>
-          </exception> <!-- io.cucumber.testng.UndefinedStepException -->
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- runScenario -->
-        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@4009e306]" started-at="2026-12-28T17:34:31 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-28T17:34:31 IST" duration-ms="252" status="FAIL">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@4009e306]" started-at="2026-12-30T18:22:18 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-30T18:22:18 IST" duration-ms="132" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -454,106 +114,68 @@ at ✽.User should gets to expected "Validotp" page(file:///C:/Users/Admin/eclip
               </value>
             </param>
           </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@4009e306]" started-at="2026-12-30T18:22:18 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-30T18:22:19 IST" duration-ms="246" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Institute creates a Batches and submits for admin review"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Corzaar IMS Mobile Automation"]]>
+              </value>
+            </param>
+          </params>
           <exception class="io.cucumber.testng.UndefinedStepException">
             <message>
-              <![CDATA[The step 'User tap Create a course button' and 7 other step(s) are undefined.
-You can implement these steps using the snippet(s) below:
+              <![CDATA[The step 'User enters the "2027-03-31" enddate of the batch' is undefined.
+You can implement this step using the snippet(s) below:
 
-@Given("User tap Create a course button")
-public void user_tap_create_a_course_button() {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-@When("User taps Add Course button")
-public void user_taps_add_course_button() {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-@When("User enters the {string} of the course")
-public void user_enters_the_of_the_course(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-@When("user enters {string} of the course")
-public void user_enters_of_the_course(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-@When("User taps the {string} for the course")
-public void user_taps_the_for_the_course(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-@When("User Set the {string} for the Course")
-public void user_set_the_for_the_course(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-@When("User sets the Course {string}")
-public void user_sets_the_course(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-@Then("User taps submit for admin review button")
-public void user_taps_submit_for_admin_review_button() {
+@When("User enters the {string} enddate of the batch")
+public void user_enters_the_enddate_of_the_batch(String string) {
     // Write code here that turns the phrase above into concrete actions
     throw new io.cucumber.java.PendingException();
 }
 ]]>
             </message>
             <full-stacktrace>
-              <![CDATA[io.cucumber.testng.UndefinedStepException: The step 'User tap Create a course button' and 7 other step(s) are undefined.
-You can implement these steps using the snippet(s) below:
+              <![CDATA[io.cucumber.testng.UndefinedStepException: The step 'User enters the "2027-03-31" enddate of the batch' is undefined.
+You can implement this step using the snippet(s) below:
 
-@Given("User tap Create a course button")
-public void user_tap_create_a_course_button() {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-@When("User taps Add Course button")
-public void user_taps_add_course_button() {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-@When("User enters the {string} of the course")
-public void user_enters_the_of_the_course(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-@When("user enters {string} of the course")
-public void user_enters_of_the_course(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-@When("User taps the {string} for the course")
-public void user_taps_the_for_the_course(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-@When("User Set the {string} for the Course")
-public void user_set_the_for_the_course(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-@When("User sets the Course {string}")
-public void user_sets_the_course(String string) {
-    // Write code here that turns the phrase above into concrete actions
-    throw new io.cucumber.java.PendingException();
-}
-@Then("User taps submit for admin review button")
-public void user_taps_submit_for_admin_review_button() {
+@When("User enters the {string} enddate of the batch")
+public void user_enters_the_enddate_of_the_batch(String string) {
     // Write code here that turns the phrase above into concrete actions
     throw new io.cucumber.java.PendingException();
 }
 
-at ✽.User tap Create a course button(file:///C:/Users/Admin/eclipse-workspace/CorzaarIMSMerchant/src/test/resources/features/2.CourseCreation.feature:5)
+at ✽.User enters the "2027-03-31" enddate of the batch(file:///C:/Users/Admin/eclipse-workspace/CorzaarIMSMerchant/src/test/resources/features/3.BatchCreate.feature:14)
 ]]>
             </full-stacktrace>
           </exception> <!-- io.cucumber.testng.UndefinedStepException -->
           <reporter-output>
           </reporter-output>
         </test-method> <!-- runScenario -->
-        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:testRunner.TestRunner@4009e306]" started-at="2026-12-28T17:34:31 IST" name="tearDownClass" finished-at="2026-12-28T17:34:31 IST" duration-ms="215" status="PASS">
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:testRunner.TestRunner@4009e306]" started-at="2026-12-30T18:22:19 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-30T18:22:19 IST" duration-ms="109" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Institute creates a coupon and submits for admin review"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Corzaar IMS Mobile Automation"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:testRunner.TestRunner@4009e306]" started-at="2026-12-30T18:22:19 IST" name="tearDownClass" finished-at="2026-12-30T18:22:19 IST" duration-ms="168" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDownClass -->

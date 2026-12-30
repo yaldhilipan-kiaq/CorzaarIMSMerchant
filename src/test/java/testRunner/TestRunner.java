@@ -26,6 +26,7 @@ import io.cucumber.testng.CucumberOptions;
 
 	 
 	    dryRun = true
+	    
 	)
 
 public class TestRunner extends AbstractTestNGCucumberTests {
